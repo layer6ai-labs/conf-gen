@@ -64,6 +64,10 @@ To run the tests, navigate to the project directory and execute:
 pytest tests/
 ```
 
+## Note
+
+There is a known issue where unexpected behaviour happens when the score function takes the same value for various entries within the same sequence. This will be updated in the future, but to avoid this behaviour you can simply add a small amount of Gaussian noise to the score function to avoid ties.
+
 ## Citing
 
 If you use any part of this repository in your research, please cite the associated paper with the following bibtex entry:
